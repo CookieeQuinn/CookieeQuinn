@@ -14,6 +14,7 @@
 
 ## My Project Case
 
+- [Next.js Blog of my kitty](https://my-nextjs-blog-xi-pearl.vercel.app/)
 - [My Blog](https://cookieequinn.github.io/)
 - [Case - XX企业官网（Typescript）](https://cookieequinn.github.io/jmtech-Test/#/)
 - [Case - 学成在线（CSS）](https://cookieequinn.github.io/html/cssdemoIndex.html))
